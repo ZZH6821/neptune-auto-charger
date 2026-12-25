@@ -8,14 +8,14 @@ class WorkflowScheduleTest(unittest.TestCase):
         content = workflow.read_text(encoding="utf-8")
 
         expected_crons = {
-            "47 18 * * *",
-            "17 19 * * *",
-            "47 19 * * *",
-            "17 20 * * *",
-            "47 20 * * *",
-            "17 21 * * *",
-            "47 21 * * *",
             "7 22 * * *",
+            "17 22 * * *",
+            "27 22 * * *",
+            "37 22 * * *",
+            "47 22 * * *",
+            "57 22 * * *",
+            "7 23 * * *",
+            "17 23 * * *",
         }
 
         self.assertEqual(content.count("    - cron:"), 8)
